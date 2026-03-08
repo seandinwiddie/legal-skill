@@ -1,0 +1,4 @@
+interface:
+  display_name: "Legal"
+  short_description: "Draft and review startup legal docs"
+  default_prompt: "Use $legal to review this agreement for startup-side risk, missing protections, filing steps, and deadline issues."
